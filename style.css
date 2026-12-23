@@ -350,6 +350,7 @@ h3 {
    PEOPLE
    -------------------------------------------------------------------------- */
 .person { margin-bottom: 0; }
+.person + .person { margin-top: 2.5rem; }
 
 .person__photo {
   width: 9rem;
